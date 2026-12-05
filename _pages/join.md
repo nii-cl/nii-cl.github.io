@@ -18,19 +18,23 @@ _styles: |
 
 #### Graduate Students
 
-We welcome prospective graduate students through the Informatics Program of the Graduate University for Advanced Studies (SOKENDAI), either in the five-year doctoral program (equivalent to a combined master's and doctoral track) or in the three-year doctoral program. Admission is based on application materials and an interview, which mainly centers on a presentation of your research plan but may also include questions on foundational knowledge in computer science. Research topics are decided flexibly through discussion. We welcome applicants not only from natural language processing and computational linguistics, but also from the humanities, especially linguistics, psychology, philosophy, and education, as well as working professionals planning to pursue a doctoral degree. If you are interested in applying, please contact us by email in advance. For more details, please refer to the [Graduate Program at NII](https://www.nii.ac.jp/graduate/en/).
+Our group accepts students through the [Informatics Program of the Graduate University for Advanced Studies (SOKENDAI)](https://www.nii.ac.jp/graduate/en/), either in the five-year doctoral program (equivalent to a combined master's and doctoral track) or in the three-year doctoral program.
+
+We welcome applicants not only from natural language processing and computational linguistics, but also from the humanities, especially linguistics, psychology, philosophy, and education, as well as working professionals planning to pursue a doctoral degree. For the three-year doctoral program, we expect prior research experience with publications in relevant fields.
+
+Before applying, please email your CV and a two-page research proposal. Due to the volume of inquiries, we prioritize replies to prospective students whose interests and experience align with our group's research focus.
 
 #### Interns
 
-We host interns through the NII International Internship Program, which accepts applications twice a year. For more details, please refer to the [NII International Internship Program](https://www.nii.ac.jp/en/about/international/mouresearch/). If you would like to work with our group, please contact us by email with your CV attached and briefly describe the research topics you are interested in.
+We host interns through the [NII International Internship Program](https://www.nii.ac.jp/en/about/international/mouresearch/), which accepts applications twice a year. Please email your CV and a brief description of your research interests.
 
 #### Postdocs
 
-Depending on the group's budget situation, we may be able to open a call for a project researcher position. It may also be possible to hire a project researcher at a postdoctoral level even when there is no active public call. If you do not already have funding on your side, please also consider applying for the [JSPS Postdoctoral Fellowships](https://www.jsps.go.jp/english/e-fellow/index.html).
+Depending on funding, postdoctoral positions may be available even when no openings are advertised. If you do not already have funding on your side, please also consider applying for the [JSPS Postdoctoral Fellowships](https://www.jsps.go.jp/english/e-fellow/index.html).
 
 #### Visitors
 
-We may be able to host visitors through institutional schemes corresponding to Visiting Researcher or Visiting Student positions. Short-term visits are also possible, and desk space can be provided.
+We may be able to host visiting researchers and students, including for short-term stays, and provide desk space.
 
 ---
 
@@ -58,7 +62,6 @@ We may be able to host visitors through institutional schemes corresponding to V
 
 - 研究室の予算状況によっては特任研究員の公募を出している・出すことが可能な場合があります。
 - 公募の有無にかかわらず特任研究員（ポスドク相当）として採用できることがあります。お問い合わせください。
-- 現状 NII では [LLM センター](https://llmc.nii.ac.jp/)の待遇がよいと思います。
 - JSPS PD の受け入れが可能です。
 
 ##### インターン
