@@ -5,7 +5,6 @@
 @use "variables" as v;
 
 body {
-  padding-bottom: 70px;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
 
@@ -28,11 +27,6 @@ body.fixed-top-nav {
   body.fixed-top-nav {
     padding-top: 88px;
   }
-}
-
-body.sticky-bottom-footer {
-  // Remove padding below footer.
-  padding-bottom: 0;
 }
 
 .container {
