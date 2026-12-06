@@ -427,6 +427,11 @@ ninja.data = [{
           description: "",
           section: "Members",handler: () => {
               window.location.href = "/members/alessandro-picardi/";
+            },},{id: "members-arisa-horiai",
+          title: 'Arisa Horiai',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/arisa-horiai/";
             },},{id: "members-daiki-asami",
           title: 'Daiki Asami',
           description: "",
@@ -442,6 +447,11 @@ ninja.data = [{
           description: "",
           section: "Members",handler: () => {
               window.location.href = "/members/junko-inose/";
+            },},{id: "members-karin-de-langis",
+          title: 'Karin De Langis',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/karin-de-langis/";
             },},{id: "members-kazuma-kimura",
           title: 'Kazuma Kimura',
           description: "",
@@ -462,11 +472,21 @@ ninja.data = [{
           description: "",
           section: "Members",handler: () => {
               window.location.href = "/members/mana-ashida/";
+            },},{id: "members-manuel-schmidt",
+          title: 'Manuel Schmidt',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/manuel-schmidt/";
             },},{id: "members-marguerite-novikov",
           title: 'Marguerite Novikov',
           description: "",
           section: "Members",handler: () => {
               window.location.href = "/members/marguerite-novikov/";
+            },},{id: "members-melika-davoodzadeh",
+          title: 'Melika Davoodzadeh',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/melika-davoodzadeh/";
             },},{id: "members-miyu-oba",
           title: 'Miyu Oba',
           description: "",
@@ -492,6 +512,11 @@ ninja.data = [{
           description: "",
           section: "Members",handler: () => {
               window.location.href = "/members/saku-sugawara/";
+            },},{id: "members-saori-morita",
+          title: 'Saori Morita',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/saori-morita/";
             },},{id: "members-satoshi-hirose",
           title: 'Satoshi Hirose',
           description: "",
@@ -502,6 +527,11 @@ ninja.data = [{
           description: "",
           section: "Members",handler: () => {
               window.location.href = "/members/senri-honda/";
+            },},{id: "members-shunsuke-sasaki",
+          title: 'Shunsuke Sasaki',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/shunsuke-sasaki/";
             },},{id: "members-sijing-qin",
           title: 'Sijing Qin',
           description: "",
@@ -522,11 +552,21 @@ ninja.data = [{
           description: "",
           section: "Members",handler: () => {
               window.location.href = "/members/tatsuhiko-akiyama/";
+            },},{id: "members-thu-hien-mai",
+          title: 'Thu Hien Mai',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/thu-hien-mai/";
             },},{id: "members-xin-sun",
           title: 'Xin Sun',
           description: "",
           section: "Members",handler: () => {
               window.location.href = "/members/xin-sun/";
+            },},{id: "members-xiuming-liu",
+          title: 'Xiuming Liu',
+          description: "",
+          section: "Members",handler: () => {
+              window.location.href = "/members/xiuming-liu/";
             },},{id: "members-yiwei-liu",
           title: 'Yiwei Liu',
           description: "",
