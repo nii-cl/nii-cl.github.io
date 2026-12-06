@@ -2,7 +2,9 @@
 layout: page
 permalink: /alumni/
 title: Alumni & Former Collaborators
-nav: false
+nav_title: Alumni
+nav: true
+nav_order: 6
 ---
 
 Former members of our group. Affiliations below are those recorded during their time with us.
