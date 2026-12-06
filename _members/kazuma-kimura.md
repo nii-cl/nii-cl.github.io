@@ -4,4 +4,5 @@ institute: "Universitat Autonoma de Barcelona"
 field: ""
 website: "https://kazumakimura17.github.io/"
 role: "research_assistant"
+status: "former"
 ---
