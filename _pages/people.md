@@ -75,3 +75,5 @@ nav_order: 1
     {% include member_info.liquid member=member %}
   {% endfor %}
 </section>
+
+<p><a href="{{ '/alumni/' | relative_url }}">Alumni &amp; former collaborators</a></p>
